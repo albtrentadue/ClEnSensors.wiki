@@ -8,7 +8,7 @@ ClEnSensor is a learning process project aimed to produce a DIY system enabling
 
 # Project Notes
 
-Reference Architecture
+[Reference Architecture](https://github.com/albtrentadue/ClEnSensors/wiki/Reference-Architecture)
 
 ***
 
