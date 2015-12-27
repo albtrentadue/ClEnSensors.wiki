@@ -1,0 +1,1 @@
+The below image describes the current reference architecture
