@@ -23,10 +23,6 @@
 La sezione <DATI> è opzionale.
 
 === Specifica del formato ===
-
-==== Note ====
-Il trasferimento dei dati utilizza la **tabella codici ASCII** a 128 caratteri (1 byte per carattere).
-
 {|
 ! Campo
 ! Descrizione
@@ -57,11 +53,33 @@ Valore letto dal livello del'alimentazione
 | '#'
 |}
 
-++ Messaggi
+==== Nota ====
+Il trasferimento dei dati utilizza la **tabella codici ASCII** a 128 caratteri (1 byte per carattere).
 
-||~ Messaggio ||~ Direzione ||~ Esempio ||
-|| IDNREQ || CTRL -> Broadcast || {{#001000IDNREQ#}} ||
-|| IDRESP || NODO -> CTRL || {{#002001IDRESP#}} ||
-|| QRYMSR || CTRL -> NODO || {{#001002QRYMSR#}} ||
-|| QRYRES || NODO -> CTRL || {{#002001QRYRES00200:0144:0256#}} ||
-|| SERROR || NODO -> CTRL || {{#002001SERROR01#}} ||
+=== Messaggi ===
+
+{|
+! Messaggio 
+! Direzione 
+! Esempio
+|-
+| IDNREQ 
+| CTRL -> Broadcast 
+| #001000IDNREQ#
+|-
+| IDRESP |
+| NODO -> CTRL 
+| #002001IDRESP#
+|-
+| QRYMSR 
+| CTRL -> NODO 
+| #001002QRYMSR#
+|-
+| QRYRES 
+| NODO -> CTRL 
+| #002001QRYRES00200:0144:0256#
+|-
+| SERROR 
+| NODO -> CTRL 
+| #002001SERROR01#
+|}
