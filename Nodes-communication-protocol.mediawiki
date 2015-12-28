@@ -1,22 +1,30 @@
-# Operazioni
+== Operazioni ==
 
-||~ Operazione ||~ Descrizione ||
-|| IDENTIFICAZIONE || Il CTRL invia a tutti i nodi un comando di autoidentificazione. _
-I nodi rispondono ciascuno con il proprio ID dopo un'attesa in secondi, dalla ricezione del comando, pari al proprio ID numerico ||
-|| INTERROGAZIONE || Il CTRL chiede ad UN nodo di inviare tutte le misure a disposizione. _
-Il nodo risponde con una sequenza di valori  ||
-|| ERRORE || Il nodo segnala una condizione di errore al CTRL ||
+{|
+! Operazione
+! Descrizione
+|-
+| IDENTIFICAZIONE
+| Il CTRL invia a tutti i nodi un comando di autoidentificazione. I nodi rispondono ciascuno con il proprio ID dopo un'attesa in secondi, dalla ricezione del comando, pari al proprio ID numerico
+|-
+| INTERROGAZIONE
+| Il CTRL chiede ad UN nodo di inviare tutte le misure a disposizione. Il nodo risponde con una sequenza di valori
+|-
+| ERRORE
+| Il nodo segnala una condizione di errore al CTRL
+|}
 
-+ Formato dei Messaggi
+== Formato dei Messaggi ==
 
-++ Formato generale
-{{<INIZIO_MESSAGGIO><MITT><DEST><TIPO_MESSAGGIO>[<DATI>]<FINE_MESSAGGIO>}}
+=== Formato generale ===
+ <nowiki>
+ <INIZIO_MESSAGGIO><MITT><DEST><TIPO_MESSAGGIO>[<DATI>]<FINE_MESSAGGIO></nowiki>
 
 La sezione <DATI> è opzionale.
 
-++ Specifica del formato
+=== Specifica del formato ===
 
-+++ Note
+==== Note ====
 Il trasferimento dei dati utilizza la **tabella codici ASCII** a 128 caratteri (1 byte per carattere).
 
 ||~ Campo ||~ Descrizione ||
@@ -43,10 +51,3 @@ Valore letto dal livello del'alimentazione ||
 || QRYMSR || CTRL -> NODO || {{#001002QRYMSR#}} ||
 || QRYRES || NODO -> CTRL || {{#002001QRYRES00200:0144:0256#}} ||
 || SERROR || NODO -> CTRL || {{#002001SERROR01#}} ||
-
-------
-
-++ Pages
-[[module ListPages pagetype="*" link_to="."]]
-%%linked_title%%
-[[/module
