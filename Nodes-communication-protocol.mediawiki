@@ -82,8 +82,7 @@ Incloudes also the voltage level read from the local battery.
 | <nowiki>#002001SERROR01#</nowiki>
 |}
 
-***
-
+----
 Copyright Alberto Trentadue - 2015, 2016
 
-"ClEnSensors" is Free Software [licensed GPLv3](https://github.com/albtrentadue/ClEnSensors/blob/master/LICENSE)
+"ClEnSensors" is Free Software [https://github.com/albtrentadue/ClEnSensors/blob/master/LICENSE licensed GPLv3]
