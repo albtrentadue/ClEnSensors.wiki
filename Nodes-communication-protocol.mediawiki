@@ -66,7 +66,7 @@ Valore letto dal livello del'alimentazione
 | CTRL -> Broadcast 
 | #001000IDNREQ#
 |-
-| IDRESP |
+| IDRESP
 | NODO -> CTRL 
 | #002001IDRESP#
 |-
