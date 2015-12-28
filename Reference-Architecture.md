@@ -1,3 +1,7 @@
 **ClEnSensors** architecure is currently undergoing a Proof of Concept (PoC) process through integration into real use cases. This means that the architecture is currently not covering all the expected functionalities and is not stable.
 
 The image below describes the current reference architecture (PoC version).
+
+_(image to be added)_
+
+**[Nodes Communication Protocol](https://github.com/albtrentadue/ClEnSensors/wiki/Nodes-communication-protocol)**
