@@ -38,7 +38,7 @@ Il trasferimento dei dati utilizza la **tabella codici ASCII** a 128 caratteri (
 | Lunghezza fissa 3 cifre: CTRL = 001; NODI = ID; Broadcast=000
 |-
 | TIPO_MESSAGGIO
-|- Lunghezza fissa 6 caratteri. 
+| Lunghezza fissa 6 caratteri. 
 IDENTIFICAZIONE = "{{IDNREQ}}" 
 RISPOSTA IDENTIFICAZIONE = "{{IDRESP}}" 
 INTERROGAZIONE = "{{QRYMSR}}" 
