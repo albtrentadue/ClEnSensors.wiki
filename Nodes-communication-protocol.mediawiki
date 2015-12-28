@@ -38,15 +38,10 @@ Il trasferimento dei dati utilizza la **tabella codici ASCII** a 128 caratteri (
 | Lunghezza fissa 3 cifre: CTRL = 001; NODI = ID; Broadcast=000
 |-
 | TIPO_MESSAGGIO
-| Lunghezza fissa 6 caratteri. 
-IDENTIFICAZIONE = "{{IDNREQ}}" 
-RISPOSTA IDENTIFICAZIONE = "{{IDRESP}}" 
-INTERROGAZIONE = "{{QRYMSR}}" 
-RISPOSTA INTERROGAZIONE = "{{QRYRES}}" 
-SEGNALAZIONE ERRORE = "{{SERROR}}"
+| Lunghezza fissa 6 caratteri.<br /> IDENTIFICAZIONE = "IDNREQ"<br /> RISPOSTA IDENTIFICAZIONE = "IDRESP"<br /> INTERROGAZIONE = "QRYMSR"<br /> RISPOSTA INTERROGAZIONE = "QRYRES"<br /> SEGNALAZIONE ERRORE = "SERROR"
 |-
 | DATI : SEQUENZA MISURE
-| <NUMERO_SORGENTE><VALORE_GREZZO><SEPARATORE>
+| <nowiki><NUMERO_SORGENTE><VALORE_GREZZO><SEPARATORE></nowiki>
 |-
 | NUMERO SORGENTE
 | Lunghezza fissa 2 cifre: da 00 a 03 : valori sensori analogici; Da 04 a 11 : valori sensori digitali; 20 : Tensione della batteria locale 
