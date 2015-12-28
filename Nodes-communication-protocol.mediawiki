@@ -42,17 +42,17 @@ The <DATA> section is optional.
 | Fixed length 2 decimal digits: from 00 to 03 : analog sensors values; From 04 to 11 : digital sensors values; 20 : local battery voltage level 
 |-
 | RAW VALUE
-| Variable length: valore letto dal sensore digitale o dalla conversione A/D del relativo pin analogico. _
-Valore letto dal livello del'alimentazione
+| Variable length: actual integer value read from the digital sensor or from the A/D conversion of the correspondent analog sensor.<br />
+Incloudes also the voltage level read from the local battery.
 |-
-| SEPARATORE
-| ":" tra i valori
+| SEPARATOR
+| ":" between ID-VALUE pairs.
 |-
-| INIZIO e FINE MESSAGGIO
+| START and END MESSAGE
 | '#'
 |}
 
-''' Nota ''': Il trasferimento dei dati utilizza la '''tabella codici ASCII''' a 128 caratteri (1 byte per carattere).
+''' Note ''': Data transfer uses '''128 chars ASCII table'''  (1 byte per character).
 
 === Messages ===
 
