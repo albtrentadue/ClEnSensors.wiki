@@ -11,38 +11,38 @@
 | The CONTROLLER queries a single remote node for all available measures. The remote node replies with a sequence of values
 |-
 | ERROR
-| The remote nodes siganls an error to the CONTROLLER
+| The remote nodes indicates an error to the CONTROLLER
 |}
 
-== Formato dei Messaggi ==
+== Message Format ==
 
-=== Formato generale ===
- <nowiki><INIZIO_MESSAGGIO><MITT><DEST><TIPO_MESSAGGIO>[<DATI>]<FINE_MESSAGGIO></nowiki>
+=== General Format ===
+ <nowiki><MESSAGGIO_START><SENDER><DEST><MESSAGGIO_TYPE>[<DATA>]<MESSAGE_END></nowiki>
 
-La sezione <DATI> è opzionale.
+The <DATA> section is optional.
 
-=== Specifica del formato ===
+=== Format Specification ===
 {|
-! Campo
-! Descrizione
+! Field
+! Description
 |-
-| MITT
-| Lunghezza fissa 3 cifre: CTRL = 001; NODI = ID
+| SENDER
+| Fixed length 3 decimal digits: CTRL = 001; NODES = ID
 |-
 | DEST
-| Lunghezza fissa 3 cifre: CTRL = 001; NODI = ID; Broadcast=000
+| Fixed length 3 decimal digits: CTRL = 001; NODES = ID; Broadcast=000
 |-
-| TIPO_MESSAGGIO
-| Lunghezza fissa 6 caratteri.<br /> IDENTIFICAZIONE = "IDNREQ"<br /> RISPOSTA IDENTIFICAZIONE = "IDRESP"<br /> INTERROGAZIONE = "QRYMSR"<br /> RISPOSTA INTERROGAZIONE = "QRYRES"<br /> SEGNALAZIONE ERRORE = "SERROR"
+| MESSAGE TYPE
+| Fixed length 6 characters.<br /> IDENTIFICATION = "IDNREQ"<br /> IDENTIFICATION REPLY = "IDRESP"<br /> QUERY MEASURES = "QRYMSR"<br /> REPLY TO QUERY MEASURES = "QRYRES"<br /> ERRORE INDICATION = "SERROR"
 |-
-| DATI : SEQUENZA MISURE
-| <nowiki><NUMERO_SORGENTE><VALORE_GREZZO><SEPARATORE></nowiki>
+| DATA: MEASURES SEQUENCE
+| <nowiki><SOURCE ID><RAW VALUE><SEPARATOR></nowiki>
 |-
-| NUMERO SORGENTE
-| Lunghezza fissa 2 cifre: da 00 a 03 : valori sensori analogici; Da 04 a 11 : valori sensori digitali; 20 : Tensione della batteria locale 
+| SOURCE_ID
+| Fixed length 2 decimal digits: from 00 to 03 : analog sensors values; From 04 to 11 : digital sensors values; 20 : local battery voltage level 
 |-
-| VALORE GREZZO
-| Lunghezza variabile: valore letto dal sensore digitale o dalla conversione A/D del relativo pin analogico. _
+| RAW VALUE
+| Variable length: valore letto dal sensore digitale o dalla conversione A/D del relativo pin analogico. _
 Valore letto dal livello del'alimentazione
 |-
 | SEPARATORE
@@ -54,7 +54,7 @@ Valore letto dal livello del'alimentazione
 
 ''' Nota ''': Il trasferimento dei dati utilizza la '''tabella codici ASCII''' a 128 caratteri (1 byte per carattere).
 
-=== Messaggi ===
+=== Messages ===
 
 {|
 ! Message 
