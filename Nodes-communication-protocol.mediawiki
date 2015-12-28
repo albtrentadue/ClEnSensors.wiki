@@ -1,0 +1,52 @@
+# Operazioni
+
+||~ Operazione ||~ Descrizione ||
+|| IDENTIFICAZIONE || Il CTRL invia a tutti i nodi un comando di autoidentificazione. _
+I nodi rispondono ciascuno con il proprio ID dopo un'attesa in secondi, dalla ricezione del comando, pari al proprio ID numerico ||
+|| INTERROGAZIONE || Il CTRL chiede ad UN nodo di inviare tutte le misure a disposizione. _
+Il nodo risponde con una sequenza di valori  ||
+|| ERRORE || Il nodo segnala una condizione di errore al CTRL ||
+
++ Formato dei Messaggi
+
+++ Formato generale
+{{<INIZIO_MESSAGGIO><MITT><DEST><TIPO_MESSAGGIO>[<DATI>]<FINE_MESSAGGIO>}}
+
+La sezione <DATI> è opzionale.
+
+++ Specifica del formato
+
++++ Note
+Il trasferimento dei dati utilizza la **tabella codici ASCII** a 128 caratteri (1 byte per carattere).
+
+||~ Campo ||~ Descrizione ||
+|| MITT || Lunghezza fissa 3 cifre: CTRL = 001; NODI = ID ||
+|| DEST || Lunghezza fissa 3 cifre: CTRL = 001; NODI = ID; Broadcast=000 ||
+|| TIPO_MESSAGGIO || Lunghezza fissa 6 caratteri. _
+IDENTIFICAZIONE = "{{IDNREQ}}" _
+RISPOSTA IDENTIFICAZIONE = "{{IDRESP}}" _
+INTERROGAZIONE = "{{QRYMSR}}" _
+RISPOSTA INTERROGAZIONE = "{{QRYRES}}" _
+SEGNALAZIONE ERRORE = "{{SERROR}}"||
+|| DATI : SEQUENZA MISURE || <NUMERO_SORGENTE><VALORE_GREZZO><SEPARATORE> ||
+|| NUMERO SORGENTE || Lunghezza fissa 2 cifre: da 00 a 03 : valori sensori analogici; Da 04 a 11 : valori sensori digitali; 20 : Tensione della batteria locale ||
+|| VALORE GREZZO || Lunghezza variabile: valore letto dal sensore digitale o dalla conversione A/D del relativo pin analogico. _
+Valore letto dal livello del'alimentazione ||
+|| SEPARATORE || ":" tra i valori ||
+|| INIZIO e FINE MESSAGGIO || '#' ||
+
+++ Messaggi
+
+||~ Messaggio ||~ Direzione ||~ Esempio ||
+|| IDNREQ || CTRL -> Broadcast || {{#001000IDNREQ#}} ||
+|| IDRESP || NODO -> CTRL || {{#002001IDRESP#}} ||
+|| QRYMSR || CTRL -> NODO || {{#001002QRYMSR#}} ||
+|| QRYRES || NODO -> CTRL || {{#002001QRYRES00200:0144:0256#}} ||
+|| SERROR || NODO -> CTRL || {{#002001SERROR01#}} ||
+
+------
+
+++ Pages
+[[module ListPages pagetype="*" link_to="."]]
+%%linked_title%%
+[[/module
