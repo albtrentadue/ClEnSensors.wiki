@@ -53,8 +53,7 @@ Valore letto dal livello del'alimentazione
 | '#'
 |}
 
-==== Nota ====
-Il trasferimento dei dati utilizza la **tabella codici ASCII** a 128 caratteri (1 byte per carattere).
+''' Nota ''': Il trasferimento dei dati utilizza la **tabella codici ASCII** a 128 caratteri (1 byte per carattere).
 
 === Messaggi ===
 
