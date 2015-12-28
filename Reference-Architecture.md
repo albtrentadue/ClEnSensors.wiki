@@ -5,3 +5,9 @@ The image below describes the current reference architecture (PoC version).
 _(image to be added)_
 
 **[Nodes Communication Protocol](https://github.com/albtrentadue/ClEnSensors/wiki/Nodes-communication-protocol)**
+
+***
+
+Copyright Alberto Trentadue - 2015, 2016
+
+"ClEnSensors" is Free Software licensed GPLv3
