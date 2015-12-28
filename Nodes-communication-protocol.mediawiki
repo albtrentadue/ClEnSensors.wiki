@@ -57,27 +57,27 @@ Valore letto dal livello del'alimentazione
 === Messaggi ===
 
 {|
-! Messaggio 
-! Direzione 
-! Esempio
+! Message 
+! Direction 
+! Example
 |-
 | IDNREQ 
 | CTRL -> Broadcast 
 | <nowiki>#001000IDNREQ#</nowiki>
 |-
 | IDRESP
-| NODO -> CTRL 
+| NODE -> CTRL 
 | <nowiki>#002001IDRESP#</nowiki>
 |-
 | QRYMSR 
-| CTRL -> NODO 
+| CTRL -> NODE
 | <nowiki>#001002QRYMSR#</nowiki>
 |-
 | QRYRES 
-| NODO -> CTRL 
+| NODE -> CTRL 
 | <nowiki>#002001QRYRES00200:0144:0256#</nowiki>
 |-
 | SERROR 
-| NODO -> CTRL 
+| NODE -> CTRL 
 | <nowiki>#002001SERROR01#</nowiki>
 |}
