@@ -1,17 +1,17 @@
-== Operazioni ==
+== Operations ==
 
 {|
-! Operazione
-! Descrizione
+! Operation
+! Description
 |-
-| IDENTIFICAZIONE
-| Il CTRL invia a tutti i nodi un comando di autoidentificazione. I nodi rispondono ciascuno con il proprio ID dopo un'attesa in secondi, dalla ricezione del comando, pari al proprio ID numerico
+| IDENTIFICATION
+| The CONTROLLER sendts an auto-identification command to all remote nodes. Remote nodes reply each with its own  ID after a waiting time, from the command receipt, equal to its own ID number
 |-
-| INTERROGAZIONE
-| Il CTRL chiede ad UN nodo di inviare tutte le misure a disposizione. Il nodo risponde con una sequenza di valori
+| QUERY
+| The CONTROLLER queries a single remote node for all available measures. The remote node replies with a sequence of values
 |-
-| ERRORE
-| Il nodo segnala una condizione di errore al CTRL
+| ERROR
+| The remote nodes siganls an error to the CONTROLLER
 |}
 
 == Formato dei Messaggi ==
