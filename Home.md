@@ -14,4 +14,4 @@ ClEnSensor is a learning process project aimed to produce a DIY system enabling
 
 Copyright Alberto Trentadue - 2015, 2016
 
-"ClEnSensors" is Free Software licensed GPLv3
+"ClEnSensors" is Free Software [licensed GPLv3](https://github.com/albtrentadue/ClEnSensors/blob/master/LICENSE)
