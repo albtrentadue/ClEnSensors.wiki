@@ -17,8 +17,7 @@
 == Formato dei Messaggi ==
 
 === Formato generale ===
- <nowiki>
- <INIZIO_MESSAGGIO><MITT><DEST><TIPO_MESSAGGIO>[<DATI>]<FINE_MESSAGGIO></nowiki>
+ <nowiki><INIZIO_MESSAGGIO><MITT><DEST><TIPO_MESSAGGIO>[<DATI>]<FINE_MESSAGGIO></nowiki>
 
 La sezione <DATI> è opzionale.
 
@@ -64,21 +63,21 @@ Valore letto dal livello del'alimentazione
 |-
 | IDNREQ 
 | CTRL -> Broadcast 
-| #001000IDNREQ#
+| <nowiki>#001000IDNREQ#</nowiki>
 |-
 | IDRESP
 | NODO -> CTRL 
-| #002001IDRESP#
+| <nowiki>#002001IDRESP#</nowiki>
 |-
 | QRYMSR 
 | CTRL -> NODO 
-| #001002QRYMSR#
+| <nowiki>#001002QRYMSR#</nowiki>
 |-
 | QRYRES 
 | NODO -> CTRL 
-| #002001QRYRES00200:0144:0256#
+| <nowiki>#002001QRYRES00200:0144:0256#</nowiki>
 |-
 | SERROR 
 | NODO -> CTRL 
-| #002001SERROR01#
+| <nowiki>#002001SERROR01#</nowiki>
 |}
