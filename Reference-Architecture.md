@@ -48,9 +48,3 @@ The images below describe the current reference architecture (PoC version).
 ## PoC Software Deployment
 
 ![ServerNodeSW_PoC.png](images/ServerNodeSW_PoC.png)
-
-***
-
-Copyright Alberto Trentadue - 2015, 2016
-
-"ClEnSensors" is Free Software [licensed GPLv3](https://github.com/albtrentadue/ClEnSensors/blob/master/LICENSE)
