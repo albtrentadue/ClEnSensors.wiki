@@ -2,7 +2,7 @@
 
 The image below describes the current reference architecture (PoC version).
 
-_(image to be added)_
+![ServerNodeSW_PoC.png](images/ServerNodeSW_PoC.png)
 
 The target architecture, full featured, integrated system is described by the following image (v1.0 version)
 
