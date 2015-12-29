@@ -6,7 +6,7 @@ The images below describe the current reference architecture (PoC version).
 
 ## PoC Nodes Deployment
 
-__(Image tobe added)__
+_(Image tobe added)_
 
 ## PoC Software Deployment
 
@@ -18,7 +18,7 @@ __(Image tobe added)__
 
 ## Target Nodes Deployment
 
-__(Image tobe added)__
+_(Image tobe added)_
 
 ## Target Software Deployment
 ![ServerNodeSW.png](images/ServerNodeSW.png)
