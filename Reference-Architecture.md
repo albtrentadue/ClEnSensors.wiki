@@ -6,7 +6,7 @@ _(image to be added)_
 
 The target architecture, full featured, integrated system is described by the following image (v1.0 version)
 
-_(image to be added)_
+![ServerNodeSW.png](images/ServerNodeSW.png)
 
 **[Nodes Communication Protocol](https://github.com/albtrentadue/ClEnSensors/wiki/Nodes-communication-protocol)**
 
