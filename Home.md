@@ -8,7 +8,7 @@ ClEnSensor is a system integration project aimed to produce a DIY system enablin
 
 # Project Notes
 
-[Reference Architecture](https://github.com/albtrentadue/ClEnSensors/wiki/Reference-Architecture)
+[Reference-Architecture]
 
 ***
 
