@@ -3,7 +3,7 @@
 The image below describes the high level architecture to be implemented by ClEnSensor.
 It is a typical distributed sensor star-topology network enabling smart reporting and control either locally or via Internet.
 
-_(HL image to be added)_
+![HLArch.png](images/HLArch.png)
 
 # Target Architecture (for v1)
 
@@ -19,7 +19,7 @@ _(HL image to be added)_
 
 Image below shows the **Control Node** SW deployment
 
-_(Image to be added)_
+![ControlNodeSW.png](images/ControlNodeSW.png)
 
 Image below shows the **Management Server** and the **Local/Remote Client** SW deployment
 
