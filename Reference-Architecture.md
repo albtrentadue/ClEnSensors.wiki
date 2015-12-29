@@ -1,8 +1,12 @@
+# PoC Architecture
+
 **ClEnSensors** architecure is currently undergoing a Proof of Concept (PoC) process through integration into real use cases. This means that the architecture is currently not covering all the expected functionalities and is not stable.
 
-The image below describes the current reference architecture (PoC version).
+The images below describes the current reference architecture (PoC version).
 
 ![ServerNodeSW_PoC.png](images/ServerNodeSW_PoC.png)
+
+# Target Architecture
 
 The target architecture, full featured, integrated system is described by the following image (v1.0 version)
 
