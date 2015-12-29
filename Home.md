@@ -2,4 +2,6 @@
 
 # Project Notes
 
-[Reference Architecture](Reference-Architecture)
+**[Reference Architecture](Reference-Architecture)**
+
+**[Nodes Communication Protocol](Nodes-communication-protocol)**
