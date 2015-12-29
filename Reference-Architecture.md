@@ -1,6 +1,6 @@
 # High Level Overall Architecture
 
-The image below describes the high level architecture to be implemented by ClEnSensor.
+The image below describes the high level architecture to be implemented by **ClEnSensor**.
 It is a typical distributed sensor star-topology network enabling smart reporting and control either locally or via Internet.
 
 ![HLArch.png](images/HLArch.png)
@@ -41,9 +41,9 @@ In the PoC version there is no Control Node. Its functions are merged into the M
 
 The images below describe the current reference architecture (PoC version).
 
-## PoC Nodes Deployment
+## PoC Components Deployment
 
-_(Image to be added)_
+![HLArch_PoC.png](images/HLArch_PoC.png)
 
 ## PoC Software Deployment
 
