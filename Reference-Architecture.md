@@ -10,6 +10,12 @@ The images below describes the current reference architecture (PoC version).
 
 The target architecture, full featured, integrated system is described by the following image (v1.0 version)
 
+## PoC Nodes Deployment
+
+__(Image tobe added)__
+
+## PoC Software Deployment
+
 ![ServerNodeSW.png](images/ServerNodeSW.png)
 
 **[Nodes Communication Protocol](https://github.com/albtrentadue/ClEnSensors/wiki/Nodes-communication-protocol)**
