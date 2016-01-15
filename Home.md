@@ -1,7 +1,7 @@
-**Welcome to the ClEnSensors wiki.**
+So, you are looking for a wiki.
 
-# Project Notes
+Good move: please follow [this link](http://clensensors.wikidot.com/).
 
-**[Reference Architecture](Reference-Architecture)**
+You won't regret ;-)
 
-**[Nodes Communication Protocol](Nodes-communication-protocol)**
+- Alberto
